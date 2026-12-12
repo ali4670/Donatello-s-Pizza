@@ -1,32 +1,38 @@
-# React + TypeScript + Vite
+# Donatello's Pizza
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A pizza brand/restaurant website project built with **React + TypeScript + Vite**.
 
-Currently, two official plugins are available:
+## Overview
+This repository contains the frontend for a Donatello's Pizza website concept, including media assets and UI implementation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React
+- TypeScript
+- Vite
+- ESLint
 
-## React Compiler
+## Project Structure (high level)
+- `src/` — app source code
+- `public/` / media assets — images/video used by the site
+- `package.json` — scripts and dependencies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Run locally
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Build
+```bash
+npm run build
+npm run preview
+```
+
+## TODO (recommended for portfolio)
+- Add live demo link
+- Add screenshots/preview GIF
+- Add features section (menu, ordering flow, animations, responsive pages, etc.)
+- Add your role/contributions
+
+## Notes
+This README replaces the default Vite template to better describe the actual project.
