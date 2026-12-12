@@ -1,5 +1,7 @@
 # Donatello's Pizza
 
+![Project banner](./assets/banner.svg)
+
 A pizza brand/restaurant website project built with **React + TypeScript + Vite**.
 
 ## Overview
